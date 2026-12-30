@@ -1,6 +1,7 @@
 {
   "version": "2.0.3",
   "versionCode": 23,
-  "notes": "150 条最高检官网官方答疑（每条附官方原文链接）；阅读页字号 13–24px 实时可调并记忆；浅色/护眼/夜间三主题；PDF/MD 导出含原文链接；仅在官网确有新增答疑时于铃铛消息中心提示（无横幅、无假通知）；手机多比例与平板竖横屏适配",
-  "apkUrl": "https://gitee.com/sudong22/jianda-open/releases/download/v2.0.3/检答网精选荟萃-v2.0.3.apk"
+  "notes": "150 条最高检官网官方答疑（每条附官方原文链接）；阅读页字号 13–24px 实时可调并记忆；浅色/护眼/夜间三主题；PDF/MD 导出含原文链接；仅在官网确有新增答疑时于铃铛消息中心提示（无横幅、无假通知）；手机多比例与平板竖横屏适配；更新通道：同源 → Gitee → GitHub 依次探测，安装包从 GitHub Release 免登录直下",
+  "apkUrl": "https://github.com/pingan-sudong/jianda-open/releases/download/v2.0.3/jianda-v2.0.3.apk",
+  "apkUrlBackup": "https://gitee.com/sudong22/jianda-open/releases/download/v2.0.3/jianda-v2.0.3.apk"
 }
