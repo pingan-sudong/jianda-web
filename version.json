@@ -1,12 +1,12 @@
 {
   "version": "2.0.3",
   "versionCode": 23,
-  "notes": "149 条最高检公开《检答网集萃》答疑（全网公开去重：最高检官网143 + 检察日报网/数字报6）（每条附官方原文链接）；阅读页字号 13–24px 实时可调并记忆；浅色/护眼/夜间三主题；PDF/MD 导出含原文链接；仅在官网确有新增答疑时于铃铛消息中心提示（无横幅、无假通知）；手机多比例与平板竖横屏适配；更新通道：同源 → Gitee → GitHub 依次探测，安装包从 GitHub Release 免登录直下",
+  "notes": "149 条最高检公开《检答网集萃》答疑（全网公开去重：最高检官网143 + 检察日报网/数字报6）（每条附官方原文链接）；阅读页字号 13–24px 实时可调并记忆；浅色/护眼/夜间三主题；PDF/MD 导出含原文链接；仅在官网确有新增答疑时于铃铛消息中心提示（无横幅、无假通知）；手机多比例与平板竖横屏适配；在线数据分发通道：同源 → Gitee Pages 国内镜像 → GitHub Pages 依次探测，安装包从 GitHub / Gitee Release 免登录直下",
   "apkUrl": "https://github.com/pingan-sudong/jianda-open/releases/download/v2.0.3/jianda-v2.0.3.apk",
   "apkUrlBackup": "https://gitee.com/sudong22/jianda-open/releases/download/v2.0.3/jianda-v2.0.3.apk",
-  "build": "20261231a",
+  "build": "20261231b",
   "count": 149,
-  "dataUrl": "data.20261231a.js",
+  "dataUrl": "data.20261231b.js",
   "updated": "2026-12-31",
-  "dataNote": "全网公开去重149条（最高检官网143 + 检察日报网/数字报6）"
+  "dataNote": "全网公开去重149条；在线数据分发v4：国内镜像优先/GitHub兜底、版本判断、全量替换、复合去重、重建检索索引；版本检查候选改GitHub Pages并加10秒硬超时"
 }
